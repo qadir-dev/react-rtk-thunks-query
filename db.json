@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "name": "Qadir",
+      "id": "MPG6uwa6p1k"
+    },
+    {
+      "name": "Shahram",
+      "id": "5FM2N5ZAYdU"
+    },
+    {
+      "name": "karmila",
+      "id": "7oEkTxJK2fo"
+    }
+  ],
+  "products": [
+    {
+      "userId": "MPG6uwa6p1k",
+      "title": "Chair",
+      "id": "K1CWZ6Fgn9c"
+    },
+    {
+      "userId": "MPG6uwa6p1k",
+      "title": "Shirt",
+      "id": "plsaZu2EOu0"
+    },
+    {
+      "userId": "5FM2N5ZAYdU",
+      "title": "Hat",
+      "id": "9ordSMTwT6E"
+    },
+    {
+      "userId": "5FM2N5ZAYdU",
+      "title": "Chicken",
+      "id": "x_r_o2B1QEs"
+    },
+    {
+      "userId": "7oEkTxJK2fo",
+      "title": "Table",
+      "id": "2NZ1u-9K2Bo"
+    },
+    {
+      "userId": "7oEkTxJK2fo",
+      "title": "Cheese",
+      "id": "LxM1mt5e-QA"
+    },
+    {
+      "userId": "MPG6uwa6p1k",
+      "title": "Pants",
+      "id": "Io-ExGOHf0I"
+    },
+    {
+      "userId": "MPG6uwa6p1k",
+      "title": "Cheese",
+      "id": "Bi8paCQ-XAU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
